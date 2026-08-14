@@ -5,10 +5,9 @@ power-market research. GPT-5.6 Sol and Luna are compared as tool-choosing
 controllers; deterministic Python functions own the data checks, calculations,
 validation, and scoring.
 
-This is deliberately not a chatbot wrapped around a spreadsheet. It is an
-experiment in whether an agent that preserves its reasoning and observations
-across a long investigation produces better, more efficient research decisions
-than an otherwise equivalent agent with truncated memory.
+The project tests whether preserving reasoning and observations across a long
+investigation improves research decisions relative to an otherwise equivalent
+agent with truncated memory.
 
 ## Research motivation
 
@@ -110,7 +109,7 @@ separate hypothesis was **not** supported. It missed the preregistered five-poin
 non-inferiority margin, achieved 14/16 rather than 16/16 exact successes, used
 8.0% more output tokens, cost 39.2% more, and took 198.6% longer than retained
 reasoning without compaction. The combined harness still beat the stateless
-baseline, but this experiment attributes that result to retention—not a measured
+baseline, but this experiment attributes that result to retention, not a measured
 compaction benefit.
 
 Read the [preregistration](experiments/001/README.md), [full result and claim
@@ -135,7 +134,7 @@ was 25.3% faster than its stateless condition.
 
 Sol remained stronger in retained-mode quality. Across the complete matrices,
 Luna used 1.5% more output tokens but recorded 19.9% less API duration and an
-estimated cost of $0.156525 versus $3.753742 for Sol—about 24 times cheaper under
+estimated cost of $0.156525 versus $3.753742 for Sol, about 24 times cheaper under
 the registered price snapshots. The cost advantage is a pricing result, not a
 token-efficiency result.
 
@@ -235,7 +234,7 @@ released with all results. They are now suitable for regression testing, not a
 second hidden-benchmark claim. Experiment 002 explicitly uses them in that
 released-suite role.
 
-A defensible project result requires:
+A comparative performance claim requires:
 
 1. freezing the prompt, tools, scoring rule, model snapshot, and run budget;
 2. creating a separate hidden episode set whose labels are withheld from model
@@ -251,12 +250,11 @@ project can and cannot support.
 
 ## Commercial relevance
 
-The project demonstrates a workflow relevant to energy analytics and junior
-data-science work: messy time-series diagnostics, walk-forward validation,
-statistical uncertainty, cost-aware strategy stress testing, programmatic LLM
-integration, agent memory, hallucination controls, and reproducible evaluation.
-The agent is an orchestration layer around auditable analytics—not a replacement
-for validation or a source of trading advice.
+The workflow combines energy-market diagnostics and walk-forward validation with
+statistical uncertainty and cost-aware strategy stress testing. The harness adds
+programmatic LLM control, retained state, citation checks, and reproducible
+evaluation. The agent orchestrates auditable analytics; it does not replace
+validation or provide trading advice.
 
 ## Status
 
