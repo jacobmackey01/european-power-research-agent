@@ -87,6 +87,26 @@ observations. The other conditions use the Responses API's native continuation.
 This lets the project isolate the value of memory and compaction while holding
 the model, prompt, tools, episodes, and evaluator constant.
 
+## Results at a glance
+
+[![Mean score, exact success and relative estimated cost for stateless, retained-reasoning and forced-compaction conditions in the Sol and Luna research-agent experiments](docs/assets/retained_state_experiment_summary.svg)](#experiment-002-luna-replication-and-sol-comparison)
+
+Eight independent synthetic episodes, with two repeated draws per condition.
+[Experiment 001](experiments/001/results.md) was the sealed first run;
+[Experiment 002](experiments/002/results.md) reused the released suite. Retained
+reasoning was supported in both experiments; forced compaction was not supported
+by its registered quality and efficiency rules.
+
+The suite deliberately stresses evidence loss beyond a three-action rolling
+window. It does not measure live market-research quality or trading performance,
+and does not establish a universal memory, model-quality, or production-agent
+advantage. The Sol/Luna comparison is descriptive because the matrices ran in
+separate time blocks. Cost bars are within-experiment indexes, not cross-model
+dollars: the registered API price snapshots differ, and Luna's lower cost
+primarily reflects model pricing rather than lower total token use. Compaction
+activated, but its high raw score does not override the failed registered
+decision rule.
+
 ## Experiment 001 result
 
 The preregistered 31 July 2026 experiment ran eight sealed synthetic episodes,
