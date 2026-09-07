@@ -36,7 +36,7 @@ interactive puzzle:
 
 The domain is intentionally different from ARC-AGI-3. A positive result would
 therefore be evidence that retained reasoning helps this particular research
-harness—not proof of a general law about all agents or all analytical work.
+harness, not proof of a general law about all agents or all analytical work.
 
 ## Implementation sources
 
